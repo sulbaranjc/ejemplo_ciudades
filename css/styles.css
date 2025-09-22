@@ -1,0 +1,95 @@
+/* ============================= */
+/* Reset básico de estilos       */
+/* ============================= */
+* {
+  margin: 0;              /* Elimina los márgenes por defecto de todos los elementos */
+  padding: 0;             /* Elimina los rellenos (espaciado interno) por defecto */
+  box-sizing: border-box; /* Hace que el ancho/alto incluyan el padding y el borde */
+}
+/* ============================= */
+/* Estilos generales del body    */
+/* ============================= */
+body {
+  font-family: Arial, sans-serif; /* Define la tipografía principal de la página */
+  line-height: 1.6;               /* Espaciado entre líneas para mejorar la legibilidad */
+  background-color: #f4f4f4;      /* Color de fondo gris claro */
+  color: #333;                    /* Color del texto en gris oscuro */
+  padding: 10px;                  /* Espacio interior alrededor de todo el contenido */
+}
+
+
+/* ============================= */
+/* Encabezado principal (header) */
+/* ============================= */
+header {
+  background: #333;   /* Fondo gris oscuro */
+  color: #fff;        /* Texto en color blanco */
+  padding: 1rem 0;    /* Espaciado vertical superior e inferior */
+}
+
+/* Estilos de la barra de navegación dentro del header */
+header  {
+  display: flex;                  /* Utiliza flexbox para organizar los elementos */
+  justify-content: space-between; /* Distribuye los elementos: uno a la izquierda y otro a la derecha */
+  align-items: center;            /* Centra verticalmente los elementos */
+  max-width: 1100px;              /* Limita el ancho máximo del contenedor */
+  margin: auto;                   /* Centra el contenedor horizontalmente */
+  padding: 0 20px;                /* Añade espacio lateral interno */
+}
+
+/* Lista de enlaces de navegación */
+header nav ul {
+  list-style: none; /* Elimina los puntos o viñetas de la lista */
+  display: flex;    /* Coloca los elementos de la lista en línea (horizontal) */
+  gap: 1rem;        /* Espaciado uniforme entre cada enlace */
+}
+
+/* Estilos para los enlaces dentro del nav */
+header nav a {
+  color: #fff;            /* Texto de los enlaces en blanco */
+  text-decoration: none;  /* Elimina el subrayado por defecto */
+}
+
+/* ============================= */
+/* Título principal              */
+/* ============================= */
+.titulo-principal {
+  text-align: center;   /* Centra el texto horizontalmente */
+  margin-top: 20px;     /* Añade espacio superior */
+  font-size: 2.2em;     /* Aumenta el tamaño de fuente (2.2 veces el tamaño base) */
+  color: #333;          /* Color del texto en gris oscuro */
+}
+
+/* ============================= */
+/* Contenido principal (main)    */
+/* ============================= */
+main {
+  max-width: 1100px;   /* Define un ancho máximo para no ocupar toda la pantalla */
+  margin: 20px auto;   /* Margen superior e inferior de 20px y centrado horizontal */
+  background: #fff;    /* Fondo blanco */
+  padding: 20px;       /* Espaciado interno de 20px en todo el contenido */
+  border-radius: 8px;  /* Bordes redondeados para un efecto más moderno */
+}
+/* ============================= */
+/* Estilos para botones          */
+/* ============================= */
+button {
+  padding: 10px 15px;   /* Espaciado interno: 10px arriba/abajo y 15px a los lados */
+  border: none;         /* Elimina los bordes por defecto */
+  background: #0077cc;  /* Fondo azul */
+  color: white;         /* Texto blanco */
+  cursor: pointer;      /* Cambia el cursor a "mano" al pasar sobre el botón */
+  border-radius: 5px;   /* Bordes redondeados del botón */
+}
+/* Estilo del botón al pasar el ratón por encima */
+button:hover {
+  background: #005fa3; /* Cambia el color de fondo a un azul más oscuro */
+}
+footer {
+  text-align: center;   /* Centra el texto dentro del pie */
+  margin-top: 20px;     /* Separa el pie del contenido anterior */
+  padding: 10px;        /* Espaciado interno de 10px */
+  background: #333;     /* Fondo gris oscuro */
+  color: #fff;          /* Texto blanco */
+  border-radius: 8px;   /* Bordes redondeados */
+}
